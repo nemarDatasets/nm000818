@@ -1,18 +1,18 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
-sub-15
-sub-16
-sub-17
+participant_id	sex	age
+sub-01	f	22
+sub-02	f	22
+sub-03	f	19
+sub-04	m	20
+sub-05	m	20
+sub-06	m	22
+sub-07	f	20
+sub-08	m	21
+sub-09	f	20
+sub-10	m	28
+sub-11	m	25
+sub-12	m	26
+sub-13	m	24
+sub-14	m	21
+sub-15	m	35
+sub-16	f	19
+sub-17	m	26

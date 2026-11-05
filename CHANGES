@@ -1,0 +1,4 @@
+1.0.1
+  - participants.tsv: sex and age of P01-P17 from the release participants.xlsx (allow-list: Sex, Age only; dates, times and serial numbers are not carried). Signal data unchanged.
+1.0.0
+  - Initial private deposit.
