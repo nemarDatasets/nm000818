@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chinpongsuwan, Siwakorn": {
+      "orcid": "0009-0004-9735-5672"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/sm52dzvj4n",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000818",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000818",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "726 MB (18 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 participants during a cycling task, collected to explore whether fNIRS can capture subjective cycling experiences such as self-reported valence. Recordings were sampled at 50 Hz over 27 source-detector pairs and are provided in BIDS-NIRS (SNIRF) format as optical density at 760 and 850 nm. Event annotations mark baseline, cycling onset and rating prompts. The release also includes per-participant self-report ratings and analysis notebooks.",
+  "methods_description": "fNIRS was recorded at 50 Hz with 27 source-detector pairs (54 channels, 760 and 850 nm) during a baseline period followed by cycling, with prompts for self-report ratings every 180 s. Original FIF files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "cycling"
+    },
+    {
+      "term": "subjective experience"
+    },
+    {
+      "term": "valence ratings"
+    },
+    {
+      "term": "optical density"
+    }
+  ],
+  "source_hash": "e2ee624487927dfd8cf9482ee67d225017c60a5b0b8ae4de16d98c011d67ec03"
+}
