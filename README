@@ -1,4 +1,4 @@
-# Exploring the potential of fNIRS in capturing subjective cycling experiences
+# fNIRS during subjective cycling experiences (Chinpongsuwan 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -56,3 +56,10 @@ Data and code for the paper Exploring the potential of fNIRS in capturing subjec
 - the source Brite CSV exports are not in the release; the FIF files are the depositor's conversion (notebook 1 says 'CSV (from Brite)', notebook 2 says 'converted from OxySoft').
 - event onsets were set by the depositor's notebook 1 (baseline starts 90 s before a 'brite_event' time, cycling starts at it, prompts every 180 s after it).
 - no paper linked (census unlinked).
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/mendeley_sm52dzvj4n/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (od: optical density not centred near 0 (absolute -log(I) or intensity labelled OD?)); channel layout CONSISTENT, 7 outlier recordings.

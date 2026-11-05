@@ -1,0 +1,876 @@
+{
+  "id": "mendeley_sm52dzvj4n",
+  "cid": "mendeley:sm52dzvj4n",
+  "format": "table",
+  "formats_seen": {
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 17,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 96658,
+      "n_times_out": 96658,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 96658,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1723.540039,
+      "events_min_onset_s": 13.54,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1933.16,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 97046,
+      "n_times_out": 97046,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 97046,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1888.859985,
+      "events_min_onset_s": 88.860001,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1940.92,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 94804,
+      "n_times_out": 94804,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 94804,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1751.699951,
+      "events_min_onset_s": 41.700001,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1896.08,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 91745,
+      "n_times_out": 91745,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 91745,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1773.859985,
+      "events_min_onset_s": 63.860001,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1834.9,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 88464,
+      "n_times_out": 88464,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 88464,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1719.73999,
+      "events_min_onset_s": 9.74,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1769.28,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 90397,
+      "n_times_out": 90397,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 90397,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1727.339966,
+      "events_min_onset_s": 17.34,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1807.94,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 116747,
+      "n_times_out": 116747,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 13,
+      "events_out": 13,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 116747,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 13,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 13,
+      "events_tsv": 13,
+      "events_max_onset_s": 2191.780029,
+      "events_min_onset_s": 121.779999,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 2334.94,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 92834,
+      "n_times_out": 92834,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 92834,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1765.199951,
+      "events_min_onset_s": 55.200001,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1856.68,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 152427,
+      "n_times_out": 152427,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 152427,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 2414.120117,
+      "events_min_onset_s": 884.119995,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 3048.54,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 94407,
+      "n_times_out": 94407,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 94407,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1744.199951,
+      "events_min_onset_s": 34.200001,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1888.14,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 93081,
+      "n_times_out": 93081,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 93081,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1737.780029,
+      "events_min_onset_s": 27.780001,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1861.62,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 89000,
+      "n_times_out": 89000,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 89000,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1746.119995,
+      "events_min_onset_s": 36.119999,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1780.0,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 92296,
+      "n_times_out": 92296,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 92296,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1789.339966,
+      "events_min_onset_s": 79.339996,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1845.92,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 82883,
+      "n_times_out": 82883,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 82883,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 1586.699951,
+      "events_min_onset_s": 56.700001,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1657.66,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 90436,
+      "n_times_out": 90436,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 11,
+      "events_out": 11,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 90436,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 11,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 11,
+      "events_tsv": 11,
+      "events_max_onset_s": 1751.300049,
+      "events_min_onset_s": 41.299999,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 1808.72,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 115870,
+      "n_times_out": 115870,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 13,
+      "events_out": 13,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 115870,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 13,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 13,
+      "events_tsv": 13,
+      "events_max_onset_s": 2182.300049,
+      "events_min_onset_s": 112.300003,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 2317.4,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-cycling_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "fif"
+      ],
+      "n_times_src": 144305,
+      "n_times_out": 144305,
+      "n_ch_src": 54,
+      "n_ch_out": 54,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 50.000000000045475,
+      "fs_out": 50.000000000045475,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 13,
+      "events_out": 13,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 144305,
+      "mne_n_ch": 54,
+      "notes": [
+        "optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD))",
+        "MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample)",
+        "FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength"
+      ],
+      "events_stats": {
+        "raw_rows": 13,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 13,
+      "events_tsv": 13,
+      "events_max_onset_s": 2806.820068,
+      "events_min_onset_s": 736.820007,
+      "events_onset_unparsable": 0,
+      "fs": 50.0,
+      "duration_s": 2886.1,
+      "pos_dim": 3,
+      "n_channels": 54,
+      "types": {
+        "NIRSCWOPTICALDENSITY": 54
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 17
+  },
+  "subjects": 17,
+  "subjects_census": "unknown",
+  "subjects_expected": null,
+  "hours": 9.574,
+  "n_ok": 17,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "participants_csv_rows": true,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 49.2
+}

@@ -1,0 +1,120 @@
+{
+ "id": "mendeley_sm52dzvj4n",
+ "qc_version": "qc-1",
+ "n_recordings": 17,
+ "n_read": 17,
+ "channels_per_recording": {
+  "54": 17
+ },
+ "n_subjects": 17,
+ "recordings_per_subject": {
+  "1": 17
+ },
+ "channels_per_subject_max": {
+  "54": 17
+ },
+ "sources_used": {
+  "10": 17
+ },
+ "detectors_used": {
+  "8": 17
+ },
+ "sd_pairs": {
+  "27": 17
+ },
+ "wavelengths": {
+  "760,850": 17
+ },
+ "channel_types_total": {
+  "od": 918
+ },
+ "channel_type_sets": {
+  "od:54": 17
+ },
+ "short_pairs": {
+  "0": 17
+ },
+ "short_how": {
+  "3D distance < 15 mm": 17
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-01/nirs/sub-01_task-cycling_nirs.snirf",
+   "subject": "01",
+   "why": [
+    "low SCI (z=-3.61)",
+    "pct_channels_flat_gt50=59.26%",
+    "pct_channels_saturated_gt5=31.48%"
+   ]
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-cycling_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=35.19%"
+   ]
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-cycling_nirs.snirf",
+   "subject": "06",
+   "why": [
+    "pct_channels_flat_gt50=29.63%"
+   ]
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-cycling_nirs.snirf",
+   "subject": "07",
+   "why": [
+    "pct_channels_flat_gt50=24.07%"
+   ]
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-cycling_nirs.snirf",
+   "subject": "09",
+   "why": [
+    "pct_channels_flat_gt50=57.41%",
+    "pct_channels_saturated_gt5=55.56%"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-cycling_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "pct_channels_flat_gt50=33.33%"
+   ]
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-cycling_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "pct_channels_saturated_gt5=25.93%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 7,
+ "outlier_subjects": [
+  {
+   "subject": "01",
+   "z_sci": -3.61,
+   "z_cardiac": 0.03
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 918,
+  "pct_channels_flat_gt50": 16.013,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 8.715,
+  "sci_median_of_recordings": 0.959942,
+  "cardiac_frac_median_of_recordings": 0.0427284,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
