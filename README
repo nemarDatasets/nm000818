@@ -1,0 +1,59 @@
+# Exploring the potential of fNIRS in capturing subjective cycling experiences
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Data and code for the paper Exploring the potential of fNIRS in capturing subjective cycling
+
+## Source
+
+- Repository: mendeley (mendeley:sm52dzvj4n)
+- Dataset DOI: https://doi.org/10.17632/sm52dzvj4n
+- URL: https://data.mendeley.com/datasets/sm52dzvj4n
+- Creators (repository metadata): Chinpongsuwan, Siwakorn
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 17 of 17 selected (table files in the release); subjects: 17; total duration: 9.574 h.
+- fNIRS recording files found by the census, by format: {}. Only the MNE-Python FIF files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 17, 'ipynb': 4, 'xlsx': 1}. They stay available from the source repository.
+- P01-P17.csv are per-participant self-report rating rows (notebook 2: 'We have a CSV file with self-report data for each participant, e.g. valence ratings'); the four analysis notebooks and participants.xlsx are not converted.
+- Tasks (BIDS task labels): cycling.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWOPTICALDENSITY': 918}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 17 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- The release file participants.xlsx (sheet 'Participants') lists Sex and Age for P01-P17; it is not carried into participants.tsv by this conversion (spreadsheet input not supported yet). Its acquisition date/time and device columns are deliberately not carried.
+
+## Conversion
+
+- MNE-Python FIF raw files were written to SNIRF 1.1. Optical-density columns became processed channels (SNIRF dataType 99999, dataTypeLabel dOD); values are unchanged. Source/detector indices are parsed from the FIF channel names ('S<s>_D<d> ...', 27 source-detector pairs); optode positions are the FIF channel locations; positions as stored in the source. Event codes from the marker (or Task) column became stim groups.
+- MNE-Python FIF raw files P01-P17.fif built by the release notebook 1_convert_csv_to_mne_raw.ipynb ('convert CSV (from Brite) data into an MNE Raw object'): 54 channels named 'S<s>_D<d> hbo|hbr' (27 source-detector pairs), sfreq 50.0 Hz, annotations 'baseline starts', 'baseline ends/cycling starts', 'prompt'. The release analysis notebook 2_waveform_analysis_pt_1.ipynb treats these channels as optical density: cell 14 'The raw data sometimes has mislabeled or inconsistent channel names from OxySoft ... map them to a consistent pattern (Sx_Dy wavelength)' renames every 'hbr' to 760 and every 'hbo' to 850, cell 15 'Set all channel type to fnirs_od (optical density)', cell 17 'Workaround for setting wavelengths' (760/850), then beer_lambert_law with a per-participant DPF. This copy follows the release notebooks: the channels are written as optical density (SNIRF dataType 99999, dataTypeLabel dOD) at 760 nm (FIF label 'hbr') and 850 nm (FIF label 'hbo'), values unchanged; the BIDS channel names are 'S<s>_D<d> 760|850' as in the notebook.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 17 of 17 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: FIF channel labels re-typed as optical density (SNIRF dataType 99999, dataTypeLabel dOD), values unchanged: 'hbr' -> 760 nm, 'hbo' -> 850 nm (release notebook 2_waveform_analysis_pt_1.ipynb: cell 14 '# The raw data sometimes has mislabeled or inconsistent channel names from OxySoft. # Below, we map them to a consistent pattern (Sx_Dy wavelength).' with rename_channels_mapping {'S1_D1 hbr': 'S1_D1 760', 'S1_D1 hbo': 'S1_D1 850', ...} for all 27 pairs; cell 15 '# Set all channel type to fnirs_od (optical density)'; cell 17 '# Workaround for setting wavelengths' (loc[9] = 760 / 850 by name suffix); 3_waveform_analysis_pt_2.ipynb: '# 0-based are the 760 nm (HbR)', '# 1-based are the 850 nm (HbO)'); BIDS channel names carry the wavelength; MNE-Python FIF raw read with mne.io.read_raw_fif; source/detector from the channel names; annotations -> events (onsets relative to the first sample); optode positions from the FIF channel locations (metres, coordinate frame 4 (FIFFV_COORD_HEAD)).
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the FIF channel locations, in metres, MNE head frame (FIFFV_COORD_HEAD). The release notebook 1_convert_csv_to_mne_raw.ipynb (cell 12) defines them in millimetres with coord_frame 'mni_tal'; MNE converted them to its head frame when the montage was set. Not transformed further.
+- Census position class: (e) none.
+
+## Events
+
+- 191 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- no associated paper identified.
+- channel kind: the FIF files label the channels hbo/hbr, but the release analysis notebook (2_waveform_analysis_pt_1.ipynb cells 14, 15, 17) treats them as optical density at 760 nm ('hbr' label) and 850 nm ('hbo' label) and applies Beer-Lambert with a per-participant DPF; the stored values (P01: 0.004 to 4.8, all positive) are not mol/L concentrations. This copy writes them as optical density at those wavelengths (values unchanged); the FIF labels are the depositor's.
+- probe wavelengths are not in the FIF files; the release states 760 and 850 nm only in notebooks 2 and 3.
+- the source Brite CSV exports are not in the release; the FIF files are the depositor's conversion (notebook 1 says 'CSV (from Brite)', notebook 2 says 'converted from OxySoft').
+- event onsets were set by the depositor's notebook 1 (baseline starts 90 s before a 'brite_event' time, cycling starts at it, prompts every 180 s after it).
+- no paper linked (census unlinked).
+

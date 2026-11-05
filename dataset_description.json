@@ -1,0 +1,28 @@
+{
+  "Name": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Chinpongsuwan, Siwakorn"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/sm52dzvj4n",
+    "https://data.mendeley.com/datasets/sm52dzvj4n"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "4eab3d511d",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/sm52dzvj4n",
+      "URL": "https://data.mendeley.com/datasets/sm52dzvj4n"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}
