@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 participants during a cycling task, collected to explore whether fNIRS can capture subjective cycling experiences. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, with optical density channels at 760 and 850 nm, task events (baseline, cycling start, prompts), and participant sex and age. Self-report rating files and analysis notebooks remain in the original release.",
-  "methods_description": "fNIRS data were recorded at 50 Hz with 27 source-detector pairs (54 channels) during a baseline period followed by cycling, with prompts every 180 s. Original MNE-Python FIF files were converted to SNIRF 1.1 as optical density at 760 and 850 nm without filtering, resampling, or rescaling.",
+  "title": "fNIRS during subjective cycling experiences (Chinpongsuwan 2025)",
+  "description": "This dataset contains continuous fNIRS recordings from 17 participants during a subjective cycling experiment, with self-report ratings such as valence collected alongside. Data were converted to BIDS-NIRS (SNIRF) from the depositor's MNE-Python files and comprise 54 channels (27 source-detector pairs at 760 and 850 nm) sampled at 50 Hz, with baseline, cycling and prompt events. The study examines the potential of fNIRS for capturing subjective cycling experiences.",
+  "methods_description": "fNIRS was recorded at 50 Hz with 27 source-detector pairs while participants cycled. Event markers denote baseline start, cycling start and prompts, which occurred every 180 s. Channels were written as optical density at 760 nm and 850 nm, with no filtering, resampling or rescaling applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "self-report"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -56,12 +56,21 @@
     "nirs"
   ],
   "sizes": [
-    "726 MB (18 files)"
+    "1.06 GB (58 files)"
   ],
   "formats": [
+    ".csv",
+    ".fif",
+    ".ipynb",
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".xlsx"
   ],
-  "source_hash": "af0d6d7fa1853c8241e09e2daafb10a43ff320e7a77019ae32bc6ab4d4a1408e"
+  "source_hash": "4a0c5a6b5f0858f947fcadfad8b8353a84ccc7037533e10c7b6de6806fc48553"
 }
