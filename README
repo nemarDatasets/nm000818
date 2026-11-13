@@ -68,7 +68,7 @@ Data and code for the paper Exploring the potential of fNIRS in capturing subjec
 
 - Repository record: Chinpongsuwan, Siwakorn (first author) (2025). Exploring the potential of fNIRS in capturing subjective cycling experiences. https://doi.org/10.17632/sm52dzvj4n
 - Association with this dataset: no-paper (data statement: Mendeley Data record of this release / deposit ReferencesAndLinks doi:10.17632/sm52dzvj4n; task: cycling / deposit TaskName cycling, 17 recordings; authors: Chinpongsuwan, Siwakorn / deposit Authors: Chinpongsuwan, Siwakorn).
-- Checked against this deposit at commit d7df8e02a0c4 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit d7df8e02a0c4 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.17632_sm52dzvj4n.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
