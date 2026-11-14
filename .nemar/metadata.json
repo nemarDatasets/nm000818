@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during subjective cycling experiences (Chinpongsuwan 2025)",
-  "description": "This dataset contains continuous fNIRS recordings from 17 participants during a subjective cycling experiment, with self-report ratings such as valence collected alongside. Data were converted to BIDS-NIRS (SNIRF) from the depositor's MNE-Python files and comprise 54 channels (27 source-detector pairs at 760 and 850 nm) sampled at 50 Hz, with baseline, cycling and prompt events. The study examines the potential of fNIRS for capturing subjective cycling experiences.",
-  "methods_description": "fNIRS was recorded at 50 Hz with 27 source-detector pairs while participants cycled. Event markers denote baseline start, cycling start and prompts, which occurred every 180 s. Channels were written as optical density at 760 nm and 850 nm, with no filtering, resampling or rescaling applied during conversion.",
+  "title": "fNIRS during cycling to capture subjective cycling experiences in adults (Chinpongsuwan 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adults collected during cycling, intended to explore whether fNIRS can capture subjective cycling experiences. Each participant has a recording with 27 source-detector pairs (54 channels) sampled at 50 Hz, with event markers for baseline, cycling start and prompts. Per-participant self-report ratings, such as valence, accompany the release. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
+  "methods_description": "fNIRS was recorded at 50 Hz with 27 source-detector pairs (760 and 850 nm) while participants cycled. Event markers denote baseline start, cycling start, and prompts every 180 s. Participants gave self-report ratings, such as valence, during cycling. The original recordings were converted to MNE-Python FIF files and then written to SNIRF as optical density.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +25,10 @@
       "term": "optical density"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "self-report"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -72,5 +70,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "4a0c5a6b5f0858f947fcadfad8b8353a84ccc7037533e10c7b6de6806fc48553"
+  "source_hash": "4579fd004ef975dbf24f15b408695637def1aaef593b674e0af42d53be20c75f"
 }
