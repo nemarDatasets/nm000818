@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during cycling to capture subjective cycling experiences in adults (Chinpongsuwan 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adults cycling, collected to explore whether fNIRS can capture subjective cycling experiences. It includes 27 source-detector pairs sampled at 50 Hz, with baseline, cycling and prompt events, and is accompanied by self-report ratings. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 27 source-detector pairs at 50 Hz (760 and 850 nm) during outdoor/real cycling, with a baseline period followed by cycling and prompts every 180 s. Original MNE-Python FIF files were converted to SNIRF 1.1 as optical density without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 17 adults during cycling, collected to explore whether fNIRS can capture subjective cycling experiences. The dataset contains 54 channels (27 source-detector pairs) sampled at 50 Hz, with annotations for baseline, cycling onset and periodic prompts. Self-report ratings accompany each participant. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
+  "methods_description": "fNIRS data were recorded during a baseline period followed by cycling, with prompts every 180 s for subjective self-report ratings such as valence. Recordings used 27 source-detector pairs at 760 and 850 nm and a 50 Hz sampling rate. Source data were converted from CSV exports to MNE-Python FIF files and then to SNIRF as optical density.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +25,12 @@
       "term": "optical density"
     },
     {
+      "term": "self-report"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "self-report"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "bdcc0903efecac473ab949a336a20e641c4631ca55ceaa1895ea6e6ab4170272"
+  "source_hash": "e72052b08f97b421aaaa9cd51fd93d4567c4dd007c92c5bb991ec70c098a0f6b"
 }
