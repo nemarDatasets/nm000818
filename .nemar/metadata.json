@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during cycling to capture subjective cycling experiences in adults (Chinpongsuwan 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adults collected during cycling, intended to explore whether fNIRS can capture subjective cycling experiences. Each participant has a recording with 27 source-detector pairs (54 channels) sampled at 50 Hz, with event markers for baseline, cycling start and prompts. Per-participant self-report ratings, such as valence, accompany the release. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
-  "methods_description": "fNIRS was recorded at 50 Hz with 27 source-detector pairs (760 and 850 nm) while participants cycled. Event markers denote baseline start, cycling start, and prompts every 180 s. Participants gave self-report ratings, such as valence, during cycling. The original recordings were converted to MNE-Python FIF files and then written to SNIRF as optical density.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adults cycling, collected to explore whether fNIRS can capture subjective cycling experiences. It includes 27 source-detector pairs sampled at 50 Hz, with baseline, cycling and prompt events, and is accompanied by self-report ratings. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 27 source-detector pairs at 50 Hz (760 and 850 nm) during outdoor/real cycling, with a baseline period followed by cycling and prompts every 180 s. Original MNE-Python FIF files were converted to SNIRF 1.1 as optical density without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,12 @@
       "term": "optical density"
     },
     {
-      "term": "self-report"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "self-report"
     }
   ],
   "related_identifiers": [
@@ -70,5 +72,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "4579fd004ef975dbf24f15b408695637def1aaef593b674e0af42d53be20c75f"
+  "source_hash": "bdcc0903efecac473ab949a336a20e641c4631ca55ceaa1895ea6e6ab4170272"
 }
