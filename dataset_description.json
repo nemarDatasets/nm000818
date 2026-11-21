@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during cycling to capture subjective cycling experiences in adults (Chinpongsuwan 2025)",
+  "Name": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -8,7 +8,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/sm52dzvj4n",
-    "https://data.mendeley.com/datasets/sm52dzvj4n"
+    "https://data.mendeley.com/datasets/sm52dzvj4n",
+    "https://doi.org/10.1371/journal.pone.0339027"
   ],
   "GeneratedBy": [
     {
@@ -26,5 +27,8 @@
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "DatasetVersion": "1.0.1",
-  "Version": "1.0.10"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)"
+  ]
 }
