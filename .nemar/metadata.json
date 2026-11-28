@@ -1,11 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adults cycling, collected to explore whether fNIRS can capture subjective cycling experiences. Recordings (about 9.6 hours in total) were made with 27 source-detector pairs at 50 Hz and are paired with event markers for baseline, cycling start and prompts. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release and include optical density channels at 760 and 850 nm.",
-  "methods_description": "fNIRS was recorded during cycling with 27 source-detector pairs (54 channels) at 50 Hz. Each session had a baseline period followed by cycling, with prompts every 180 s. Self-report ratings such as valence were collected per participant. The original MNE-Python FIF files were converted to SNIRF 1.1 with values unchanged.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adults cycling, collected to explore whether fNIRS can capture subjective cycling experiences. Recordings (about 9.6 hours in total, 27 source-detector pairs at 50 Hz, 760 and 850 nm) are provided as optical density in BIDS-NIRS/SNIRF format. Event markers for baseline, cycling start and prompts are included. The per-participant self-report ratings (CSV files) are part of the original source release only and were not converted to BIDS; they remain available from the source repository.",
+  "methods_description": "Participants cycled while fNIRS was recorded with 27 source-detector pairs at 50 Hz (760 and 850 nm). Baseline and cycling periods were annotated, with prompts every 180 s after cycling started. The depositor's MNE-Python FIF files were converted to SNIRF 1.1 with values unchanged.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Chinpongsuwan, Siwakorn": {
       "orcid": "0009-0004-9735-5672"
@@ -25,12 +25,23 @@
       "term": "optical density"
     },
     {
+      "term": "self-report"
+    },
+    {
+      "term": "naturalistic"
+    },
+    {
+      "term": "mobile neuroimaging"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "self-report"
+      "term": "Bicycling",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001642"
     }
   ],
   "related_identifiers": [
@@ -78,5 +89,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "bdf22cdc220e5232c0c8608a759aae23d172a78086260d23c19f9e423d23fccf"
+  "source_hash": "7139d49089d263c394323e2dc48f443b2e035796cccfa83e152f7575811a24dd"
 }
