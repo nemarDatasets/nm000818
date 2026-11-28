@@ -1,7 +1,9 @@
 # fNIRS during cycling to capture subjective cycling experiences in adults (Chinpongsuwan 2025)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds optical density, not measured light intensities. The values are those of the release, unchanged.
+- The repository record does not describe how these values were produced from the measured intensities. This copy's README records, from the release's own files or the associated paper: "channel kind: the FIF files label the channels hbo/hbr, but the release analysis notebook (2_waveform_analysis_pt_1.ipynb cells 14, 15, 17) treats them as optical density at 760 nm ('hbr' label) and 850 nm ('hbo' label) and applies Beer-Lambert with a per-participant DPF; the stored values (P01: 0.004 to 4.8, all positive) are not mol/L concentrations. This copy writes them as optical density at those wavelengths (values unchanged); the FIF labels are the depositor's." Source format as read by the converter: MNE-Python FIF raw files.
 ## Original description (repository metadata, shortened)
 
 Data and code for the paper Exploring the potential of fNIRS in capturing subjective cycling
