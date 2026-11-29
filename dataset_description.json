@@ -30,8 +30,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.1",
-  "Version": "1.0.11",
+  "DatasetVersion": "1.0.12",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)"
   ]
