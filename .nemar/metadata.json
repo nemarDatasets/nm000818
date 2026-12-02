@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adult participants cycling, collected to explore whether fNIRS can capture subjective cycling experiences. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release. The recordings hold optical density at 760 and 850 nm across 27 source-detector pairs (50 Hz, about 9.6 hours in total), with event markers for baseline, cycling start and periodic prompts.",
-  "methods_description": "fNIRS was recorded at 50 Hz with 27 source-detector pairs at 760 and 850 nm while participants cycled. The recording began with a baseline period, followed by cycling with prompts every 180 s. Self-report ratings such as valence were collected for each participant. The depositor's MNE-Python FIF files were converted to SNIRF 1.1 with values unchanged.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adult participants cycling, collected to explore whether fNIRS can capture subjective cycling experiences. Recordings (about 9.6 hours in total, 27 source-detector pairs, 50 Hz) are provided as optical density at 760 and 850 nm in BIDS-NIRS (SNIRF) format, with event markers for baseline, cycling, and prompts. It is a signal-identical BIDS conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous fNIRS was recorded at 50 Hz with 27 source-detector pairs (760 and 850 nm) while participants cycled. Baseline, cycling and prompt annotations were recorded, and self-report ratings were collected per participant. The released MNE-Python FIF files were converted to SNIRF 1.1 with values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,12 +25,18 @@
       "term": "optical density"
     },
     {
+      "term": "self-report"
+    },
+    {
+      "term": "valence ratings"
+    },
+    {
+      "term": "naturalistic cycling"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "cognitive load"
     }
   ],
   "related_identifiers": [
@@ -69,7 +75,6 @@
     ".ipynb",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -78,5 +83,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "78e42559837c96c91c296a0ea78889b3f5d856f994f4b4ec20c440902c291d26"
+  "source_hash": "4155d7cadc28eee8a08cc6b3a5f100a764a3c1e8f6e9859e574e6d4796a8e4e0"
 }
