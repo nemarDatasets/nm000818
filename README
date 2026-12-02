@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Data and code for the paper Exploring the potential of fNIRS in capturing subjective cycling
 
+
+## Citation and contact
+
+Chinpongsuwan, Siwakorn. "Exploring the potential of fNIRS in capturing subjective cycling experiences". https://data.mendeley.com/datasets/sm52dzvj4n. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:sm52dzvj4n)
@@ -18,6 +23,17 @@ Data and code for the paper Exploring the potential of fNIRS in capturing subjec
 - Creators (repository metadata): Chinpongsuwan, Siwakorn
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212).
+
+
+## At a glance
+
+- 17 participant(s); 17 SNIRF recording(s); task(s): cycling; sampling 50.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

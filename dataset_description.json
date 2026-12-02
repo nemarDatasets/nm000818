@@ -25,13 +25,13 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/sm52dzvj4n",
+      "DOI": "10.17632/sm52dzvj4n",
       "URL": "https://data.mendeley.com/datasets/sm52dzvj4n"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.12",
-  "Version": "1.0.12",
+  "HowToAcknowledge": "Please cite Chinpongsuwan, Siwakorn. \"Exploring the potential of fNIRS in capturing subjective cycling experiences\". https://data.mendeley.com/datasets/sm52dzvj4n, and this NEMAR deposit.",
+  "DatasetVersion": "1.0.13",
+  "Version": "1.0.13",
   "EthicsApprovals": [
     "Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)"
   ]
