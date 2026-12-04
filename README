@@ -27,7 +27,7 @@ Chinpongsuwan, Siwakorn. "Exploring the potential of fNIRS in capturing subjecti
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212).
 
 
@@ -78,7 +78,7 @@ Chinpongsuwan, Siwakorn. "Exploring the potential of fNIRS in capturing subjecti
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/mendeley_sm52dzvj4n/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/mendeley_sm52dzvj4n/: provenance and exclusion records (`MANIFEST.tsv`, `EXCLUDED.tsv`; see `sourcedata/README`). Original archives, dated native recordings, workbooks, and auxiliary documents/images are omitted from this public deposit and remain available at the upstream source record.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (od: optical density not centred near 0 (absolute -log(I) or intensity labelled OD?)); channel layout CONSISTENT, 7 outlier recordings.
