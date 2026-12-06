@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adult participants while cycling, collected to explore whether fNIRS can capture subjective cycling experiences. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release. The data are stored as optical density at 760 and 850 nm, sampled at 50 Hz, with 191 event annotations (baseline start and end, cycling start, and prompts) written to events.tsv files. The per-participant self-report rating files (CSV) and analysis notebooks remain available only from the source release.",
-  "methods_description": "fNIRS was recorded at 50 Hz from 27 source-detector pairs (54 channels) while participants cycled, with annotations marking baseline, cycling start and prompts. The original FIF files were converted to SNIRF 1.1 with values unchanged. Channels are written as optical density at 760 nm and 850 nm. The study was approved by the University of Twente NES Ethics Committee.",
+  "description": "A BIDS-NIRS conversion of a 17-participant functional near-infrared spectroscopy (fNIRS) dataset recorded during cycling, originally released on Mendeley Data. The recordings were collected to explore whether fNIRS can capture subjective cycling experiences and cyclists' neural activity. The release stores optical density values at 760 nm and 850 nm, converted unchanged from MNE-Python FIF files into SNIRF format.",
+  "methods_description": "Original MNE-Python FIF raw files from the Mendeley Data release were converted to SNIRF/BIDS-NIRS. The depositor's channels labelled hbo/hbr are written as optical density at 850 nm and 760 nm respectively, with values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,10 +19,7 @@
       "term": "cycling"
     },
     {
-      "term": "Spectroscopy, Near-Infrared"
-    },
-    {
-      "term": "subjective experience"
+      "term": "cognitive load"
     },
     {
       "term": "optical density"
@@ -31,10 +28,9 @@
       "term": "BIDS-NIRS"
     },
     {
-      "term": "Bicycling"
-    },
-    {
-      "term": "Hemodynamics"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -57,6 +53,11 @@
       "identifier": "10.1371/journal.pone.0339027",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.17632/sm52dzvj4n.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -68,7 +69,6 @@
     "1.06 GB (58 files)"
   ],
   "formats": [
-    ".ipynb",
     ".json",
     ".md",
     ".py",
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2dad7a6489a52e05021d8b0f8b6a92f62f6d2e919591f7965819a37d5ebcd0a8"
+  "source_hash": "5ee8709c22a1cbd9ef51b7e9c024e1d62fb34d8ac908c48f3a5eff3b71c35302"
 }
