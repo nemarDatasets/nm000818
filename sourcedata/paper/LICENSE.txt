@@ -1,6 +1,0 @@
-Repository record: Exploring the potential of fNIRS in capturing subjective cycling experiences
-DOI: https://doi.org/10.17632/sm52dzvj4n
-Journal / year: n/a 2025
-File: 10.17632_sm52dzvj4n.txt: plain text of the copy at https://api.datacite.org/dois/10.17632%2Fsm52dzvj4n (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000818.meta.json (licence_of_this_copy); text record text/nm000818.txt; retrieved 2026-11-08T15:42:58Z.
-Please cite the repository record; the licence terms above apply to these files.

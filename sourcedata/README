@@ -1,9 +1,0 @@
-# sourcedata of this NEMAR deposit
-
-## Upstream provenance and exclusion record
-
-- Source title: Exploring the potential of fNIRS in capturing subjective cycling experiences
-- Source DOI / URL: 10.17632/sm52dzvj4n https://data.mendeley.com/datasets/sm52dzvj4n
-- Licence recorded for this deposit: CC-BY-4.0; see LICENCE-source.txt.
-- Retained original data files and archives: omitted from `sourcedata/` in this public NEMAR deposit (see `EXCLUDED.tsv` where present) to exclude unscreened archives, workbooks, auxiliary documents/images, and files carrying exact recording dates or local paths. The original upstream files remain archived at the source repository.
-- The BIDS validator does not read `sourcedata/`.

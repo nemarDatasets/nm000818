@@ -7,8 +7,8 @@
     "Chinpongsuwan, Siwakorn"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/sm52dzvj4n",
-    "https://data.mendeley.com/datasets/sm52dzvj4n",
+    "https://doi.org/10.17632/sm52dzvj4n.1",
+    "https://data.mendeley.com/datasets/sm52dzvj4n/1",
     "https://doi.org/10.1371/journal.pone.0339027"
   ],
   "GeneratedBy": [
@@ -25,13 +25,13 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17632/sm52dzvj4n",
-      "URL": "https://data.mendeley.com/datasets/sm52dzvj4n"
+      "DOI": "10.17632/sm52dzvj4n.1",
+      "URL": "https://data.mendeley.com/datasets/sm52dzvj4n/1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Chinpongsuwan, Siwakorn. \"Exploring the potential of fNIRS in capturing subjective cycling experiences\". https://data.mendeley.com/datasets/sm52dzvj4n, and this NEMAR deposit.",
-  "DatasetVersion": "1.0.14",
-  "Version": "1.0.14",
+  "HowToAcknowledge": "Please cite \"Exploring the potential of fNIRS in capturing subjective cycling experiences\" (https://data.mendeley.com/datasets/sm52dzvj4n/1) and the associated study (https://doi.org/10.1371/journal.pone.0339027).",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)"
   ]
