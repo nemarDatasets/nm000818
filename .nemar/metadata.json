@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "A BIDS-NIRS conversion of a 17-participant functional near-infrared spectroscopy (fNIRS) dataset recorded during cycling, originally released on Mendeley Data. The recordings were collected to explore whether fNIRS can capture subjective cycling experiences and cyclists' neural activity. The release stores optical density values at 760 nm and 850 nm, converted unchanged from MNE-Python FIF files into SNIRF format.",
-  "methods_description": "Original MNE-Python FIF raw files from the Mendeley Data release were converted to SNIRF/BIDS-NIRS. The depositor's channels labelled hbo/hbr are written as optical density at 850 nm and 760 nm respectively, with values unchanged.",
+  "description": "A BIDS-NIRS conversion of a 17-participant functional near-infrared spectroscopy (fNIRS) dataset recorded during cycling, originally released on Mendeley Data. The dataset explores whether fNIRS can capture subjective cycling experiences. The released values are optical density at 760 nm and 850 nm, converted unchanged to SNIRF format.",
+  "methods_description": "fNIRS recordings from cyclists were originally stored as MNE-Python FIF raw files and converted to SNIRF/BIDS-NIRS. The stored values are optical density at 760 nm and 850 nm, not mol/L concentrations. The depositor's analysis applied Beer-Lambert with a per-participant DPF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,18 +19,18 @@
       "term": "cycling"
     },
     {
-      "term": "cognitive load"
-    },
-    {
-      "term": "optical density"
-    },
-    {
-      "term": "BIDS-NIRS"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "subjective experience"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5ee8709c22a1cbd9ef51b7e9c024e1d62fb34d8ac908c48f3a5eff3b71c35302"
+  "source_hash": "edf2accbf6496564b43a96acf2034af7d93a7afa603b57b1d3c109c68e067422"
 }
