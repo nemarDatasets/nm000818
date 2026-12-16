@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "A BIDS-NIRS conversion of a 17-participant functional near-infrared spectroscopy (fNIRS) dataset recorded during cycling, originally released on Mendeley Data. The dataset explores whether fNIRS can capture subjective cycling experiences. The released values are optical density at 760 nm and 850 nm, converted unchanged to SNIRF format.",
-  "methods_description": "fNIRS recordings from cyclists were originally stored as MNE-Python FIF raw files and converted to SNIRF/BIDS-NIRS. The stored values are optical density at 760 nm and 850 nm, not mol/L concentrations. The depositor's analysis applied Beer-Lambert with a per-participant DPF.",
+  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset from 17 participants who cycled, collected to explore whether fNIRS can capture subjective cycling experiences. The data were converted from the Mendeley Data release (version 1) into SNIRF format. The released values are optical density at 760 nm and 850 nm, and they are stored unchanged. The dataset accompanies a separate journal article on cyclist cognitive load.",
+  "methods_description": "The source MNE-Python FIF raw files were converted to SNIRF 1.1 under BIDS 1.10.0. The released channels carry hbo/hbr labels but hold optical density at 850 nm and 760 nm. They are written unchanged as optical density at those wavelengths.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,14 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "cognitive load"
     },
     {
-      "term": "subjective experience"
+      "term": "SNIRF"
     },
     {
       "term": "BIDS-NIRS"
@@ -78,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "edf2accbf6496564b43a96acf2034af7d93a7afa603b57b1d3c109c68e067422"
+  "source_hash": "32059a3e7a265a898381fab0bda73dae69415992507c6b2f1981421677703989"
 }
