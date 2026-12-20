@@ -1,3 +1,7 @@
+1.0.19	2026-12-20
+  - Replaced the internal converter identity and source URL with neutral deposit metadata.
+  - Restored concise derivative-processing and on-disk event documentation in README.md, including the FIF hbo/hbr labels and optical-density interpretation.
+
 1.0.18	2026-12-20
   - Reconciled the README with the on-disk release inventory, exact source and publication citations, and recording facts.
   - Replaced the root licence notice with the official NEMAR CC-BY-4.0 text.
@@ -78,4 +82,3 @@
 
 1.0.0	2026-11-05
   - Initial NEMAR deposit: BIDS-NIRS conversion of the public source release.
-

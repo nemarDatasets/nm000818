@@ -17,7 +17,7 @@
       "Description": "The release holds optical density and no measured light intensities; this copy converts the released values unchanged. The repository record does not describe how these values were produced from the measured intensities. This copy's README records, from the release's own files or the associated paper: \"channel kind: the FIF files label the channels hbo/hbr, but the release analysis notebook (2_waveform_analysis_pt_1.ipynb cells 14, 15, 17) treats them as optical density at 760 nm ('hbr' label) and 850 nm ('hbo' label) and applies Beer-Lambert with a per-participant DPF; the stored values (P01: 0.004 to 4.8, all positive) are not mol/L concentrations. This copy writes them as optical density at those wavelengths (values unchanged); the FIF labels are the depositor's.\" Source format as read by the converter: MNE-Python FIF raw files."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fNIRS BIDS converter",
       "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/nemarDatasets/nm000818/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -31,7 +31,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite \"Exploring the potential of fNIRS in capturing subjective cycling experiences\" (https://data.mendeley.com/datasets/sm52dzvj4n/1) and the associated study (https://doi.org/10.1371/journal.pone.0339027).",
-  "Version": "1.0.18",
+  "Version": "1.0.19",
   "EthicsApprovals": [
     "Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)"
   ]
