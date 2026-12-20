@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 17 participants cycling, converted to BIDS-NIRS (SNIRF 1.1) from a Mendeley Data release. Each participant has one sessionless recording of 54 channels sampled at 50 Hz, totalling about 9.6 hours. The data are released as optical density at two wavelengths (760 and 850 nm). The study explores the potential of fNIRS for capturing subjective cycling experiences and the cognitive load of cyclists in traffic.",
-  "methods_description": "fNIRS was recorded at 50 Hz on 54 channels while participants cycled. The depositor's MNE-Python FIF files were converted to SNIRF/BIDS-NIRS. The stored values are optical density at 760 and 850 nm, left unchanged by the conversion, although the original FIF files label the channels hbo/hbr. A montage derivative in fsaverage space is included.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 17 participants cycling, collected to explore whether fNIRS can capture subjective cycling experiences. Each recording has 54 channels sampled at 50 Hz, about 9.57 hours in total, with baseline and prompt event markers. This BIDS-NIRS derivative release (SNIRF format) holds optical density values at 760 and 850 nm converted unchanged from the original Mendeley Data deposit.",
+  "methods_description": "Participants cycled while fNIRS was recorded with 54 channels at 50 Hz at nominal wavelengths of 760 and 850 nm. Events mark baseline start, the baseline end/cycling start, and repeated prompts. Source MNE-Python FIF files were converted to BIDS-NIRS/SNIRF with the signal values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,9 +16,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "cycling"
     },
     {
@@ -28,7 +25,12 @@
       "term": "optical density"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "subjective experience"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -77,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "126892d1ce672e0a6cd581a6144a18ecf323f50e76380fd1347df58302b514e8"
+  "source_hash": "1631e1e27e276ff946326b1a848ad329010180ea6c5b2a5d842553164039d602"
 }
