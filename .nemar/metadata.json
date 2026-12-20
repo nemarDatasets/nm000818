@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset from 17 participants who cycled, collected to explore whether fNIRS can capture subjective cycling experiences. The data were converted from the Mendeley Data release (version 1) into SNIRF format. The released values are optical density at 760 nm and 850 nm, and they are stored unchanged. The dataset accompanies a separate journal article on cyclist cognitive load.",
-  "methods_description": "The source MNE-Python FIF raw files were converted to SNIRF 1.1 under BIDS 1.10.0. The released channels carry hbo/hbr labels but hold optical density at 850 nm and 760 nm. They are written unchanged as optical density at those wavelengths.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 17 participants cycling, converted to BIDS-NIRS (SNIRF 1.1) from a Mendeley Data release. Each participant has one sessionless recording of 54 channels sampled at 50 Hz, totalling about 9.6 hours. The data are released as optical density at two wavelengths (760 and 850 nm). The study explores the potential of fNIRS for capturing subjective cycling experiences and the cognitive load of cyclists in traffic.",
+  "methods_description": "fNIRS was recorded at 50 Hz on 54 channels while participants cycled. The depositor's MNE-Python FIF files were converted to SNIRF/BIDS-NIRS. The stored values are optical density at 760 and 850 nm, left unchanged by the conversion, although the original FIF files label the channels hbo/hbr. A montage derivative in fsaverage space is included.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,19 +16,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "cycling"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "cycling"
     },
     {
       "term": "cognitive load"
     },
     {
-      "term": "SNIRF"
+      "term": "optical density"
     },
     {
       "term": "BIDS-NIRS"
@@ -70,6 +67,7 @@
     "1.06 GB (58 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -79,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "32059a3e7a265a898381fab0bda73dae69415992507c6b2f1981421677703989"
+  "source_hash": "126892d1ce672e0a6cd581a6144a18ecf323f50e76380fd1347df58302b514e8"
 }
