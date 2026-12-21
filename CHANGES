@@ -1,3 +1,7 @@
+1.0.20	2026-12-21
+	- Scrubbed internal processing and environment references from conversion and processing documentation and the fNIRS montage derivative; standardized derivative generator metadata.
+	- Updated dataset version; no data, code, or sourcedata files were deleted.
+
 1.0.19	2026-12-20
   - Replaced the internal converter identity and source URL with neutral deposit metadata.
   - Restored concise derivative-processing and on-disk event documentation in README.md, including the FIF hbo/hbr labels and optical-density interpretation.
