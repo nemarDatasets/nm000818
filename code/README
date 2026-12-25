@@ -1,4 +1,8 @@
-# Conversion utilities
+# Code
 
-- `conversion/`: BIDS conversion scripts.
-- `summary.json`: conversion summary.
+- `conversion/`: BIDS conversion scripts, their inputs and `run.sh`.
+- `processing/`: optional fNIRS processing pipeline.
+- `qc/`: channel, unit and recording quality-control tables.
+
+The original source files are not included in this dataset. To re-run the conversion, download them from
+https://data.mendeley.com/datasets/sm52dzvj4n/1 and place them in `sourcedata/mendeley_sm52dzvj4n/`.

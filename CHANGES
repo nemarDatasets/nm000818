@@ -1,3 +1,11 @@
+1.0.21	2026-12-25
+	- Added Manufacturer and ManufacturersModelName (Artinis Brite MKII, from the associated article) to the 17 NIRS sidecars.
+	- EthicsApprovals now quotes the full approval sentence of the associated article.
+	- README.md: separate Acquisition, Source, Licence and Ethics sections; listed the source files that are not included.
+	- participants.json: corrected the participant_id description and added levels for sex.
+	- code/README and code/conversion/run.sh: corrected the inventory and stated that the source files must be downloaded first.
+	- No recording, channel or event file changed.
+
 1.0.20	2026-12-21
 	- Scrubbed internal processing and environment references from conversion and processing documentation and the fNIRS montage derivative; standardized derivative generator metadata.
 	- Updated dataset version; no data, code, or sourcedata files were deleted.

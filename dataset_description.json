@@ -31,8 +31,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite \"Exploring the potential of fNIRS in capturing subjective cycling experiences\" (https://data.mendeley.com/datasets/sm52dzvj4n/1) and the associated study (https://doi.org/10.1371/journal.pone.0339027).",
-  "Version": "1.0.20",
+  "Version": "1.0.21",
   "EthicsApprovals": [
-    "Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)"
+    "The experimental setup and study were reviewed and approved by the Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)."
   ]
 }
