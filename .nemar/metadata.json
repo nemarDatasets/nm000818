@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 participants cycling, collected to explore whether fNIRS can capture subjective cycling experiences. Each recording has 54 channels sampled at 50 Hz (about 9.57 hours in total), stored as optical density at 760 and 850 nm in BIDS-NIRS/SNIRF format. Event markers label baseline, the start of cycling, and repeated prompts.",
-  "methods_description": "fNIRS was recorded with 54 channels at 50 Hz during cycling, with baseline and prompt event markers. The depositor's MNE-Python FIF files were converted to SNIRF/BIDS-NIRS with the signal values unchanged, and stored as continuous-wave optical density at nominal wavelengths of 760 and 850 nm.",
+  "description": "A BIDS-NIRS derivative release of continuous-wave fNIRS recordings from 17 participants who cycled a pre-defined route. Signals were acquired over the prefrontal cortex with 54 channels (27 source-detector pairs at 760 and 850 nm) sampled at 50 Hz, for about 9.57 hours in total. The data are optical density values converted unchanged from the Mendeley Data release to SNIRF, with event markers for baseline, cycling start, and prompts.",
+  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters and 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. The source MNE-Python FIF files were converted to BIDS-NIRS/SNIRF with the signal values left unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,22 +16,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "cycling"
     },
     {
-      "term": "cognitive load"
+      "term": "prefrontal cortex"
     },
     {
       "term": "optical density"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "cognitive load"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -80,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "eab3617889e75b71406d0d67e67a8526332cb2412b17489d3dbcb3346f0b9a41"
+  "source_hash": "0b0e790dbada7b1813de896767718b50c45b9687d5a3f77b49cf83b865b0a6a3"
 }
