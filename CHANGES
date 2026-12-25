@@ -4,6 +4,7 @@
 	- README.md: separate Acquisition, Source, Licence and Ethics sections; listed the source files that are not included.
 	- participants.json: corrected the participant_id description and added levels for sex.
 	- code/README and code/conversion/run.sh: corrected the inventory and stated that the source files must be downloaded first.
+	- derivatives/neuralreport/summary.json: removed an internal environment name from a note.
 	- No recording, channel or event file changed.
 
 1.0.20	2026-12-21
