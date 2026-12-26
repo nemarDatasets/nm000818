@@ -1,3 +1,6 @@
+1.0.25	2026-12-26
+	- Marked three flat/constant-signal channels as status=bad in sub-07 (2 channels) and sub-16 (1 channel) channels.tsv and documented them in README.
+	- Recorded prior removal of an extraneous/non-recording file from the repository.
 1.0.23	2026-12-26
 	- README.md: corrected the title of the associated PLOS One article and stated how it relates to these recordings; named the separate DANS deposit that is not used here.
 	- README.md: listed all 34 CSV files of the source release (17 fNIRS exports and 17 self-report files); earlier versions listed 17.
