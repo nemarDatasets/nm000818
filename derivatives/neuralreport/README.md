@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Exploring the potential of
 - **Total Recording Duration**: 9.5744 hours
 - **Sampling Frequencies (Hz)**: 50.0
 - **Channel Counts**: {'min': 54, 'max': 54, 'median': 54.0, 'unique': [54]}
-- **Bad Channel Fraction**: 0.0044
+- **Bad Channel Fraction**: 0.4020
