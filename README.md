@@ -35,4 +35,4 @@ The root contains BIDS-NIRS recordings under `sub-01/` through `sub-17/`, conver
 
 ## Channel Quality Notes
 
-Seven channels (out of 918 total across 17 recordings) are marked `bad` in `*_channels.tsv`: six practically constant channels in `sub-07` (`status_description: "constant signal"`) and one very weak channel in `sub-16` (0-indexed channel 17, `status_description: "very weak signal"`). All other 911 channels are marked `good`.
+Of the 918 channels across the 17 recordings, 29 are marked `bad` in `*_channels.tsv`: six practically constant channels in `sub-07` (`status_description: "constant signal"`), one very weak channel in `sub-16` (0-indexed channel 17, `status_description: "very weak signal"`), and 22 channels that sit at the highest recorded value (4.8165) for at least half of the recording (`status_description: "at ceiling for at least half of the recording"`; 8 in `sub-01`, 1 in `sub-05`, 2 in `sub-07` and 11 in `sub-09`). The other 889 channels are marked `good`; some of them reach the same ceiling for shorter periods. NEMAR marked the 22 channels during its publication review.
