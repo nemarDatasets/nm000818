@@ -38,4 +38,4 @@ Three channels with flat or constant signal segments are marked  () in their  si
 
 ## Channel Quality Notes
 
-Seven channels (out of 918 total across 17 recordings) are marked  in : six practically constant channels in  () and one very weak channel in  (0-indexed channel 17, ). All other 911 channels are marked .
+Seven channels (out of 918 total across 17 recordings) are marked `bad` in `*_channels.tsv`: six practically constant channels in `sub-07` (`status_description: "constant signal"`) and one very weak channel in `sub-16` (0-indexed channel 17, `status_description: "very weak signal"`). All other 911 channels are marked `good`.
