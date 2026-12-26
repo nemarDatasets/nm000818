@@ -1,3 +1,6 @@
+1.0.22	2026-12-26
+	- dataset_description.json: GeneratedBy description no longer attributes to README.md a passage that README.md does not contain.
+
 1.0.21	2026-12-25
 	- Added Manufacturer and ManufacturersModelName (Artinis Brite MKII, from the associated article) to the 17 NIRS sidecars.
 	- EthicsApprovals now quotes the full approval sentence of the associated article.
