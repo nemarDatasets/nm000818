@@ -8,7 +8,7 @@ This is a BIDS-NIRS 1.10.0 derivative release in SNIRF 1.1 format from Mendeley 
 
 The source MNE-Python FIF files were converted to BIDS-NIRS/SNIRF. The released signal values were written unchanged. This is a derivative dataset because the signals are optical density (processed from measured light intensities), not raw measured intensities. The source FIF files label channels `hbo`/`hbr`; the release analysis treats `hbr` as 760 nm and `hbo` as 850 nm. In this copy, each root `*_channels.tsv` records 54 `NIRSCWOPTICALDENSITY` channels at nominal wavelengths 760 and 850 nm (units `n/a`), so the values are not molar hemoglobin concentrations.
 
-All 17 participants have one `*_events.tsv` on disk. Event rows use `baseline starts` where present, `baseline ends/cycling starts`, and repeated `prompt` markers; durations are `n/a`. `sub-02` has no `baseline starts` row in its event file. The root `task-cycling_events.json` describes the event columns.
+All 17 participants have one `*_events.tsv` on disk. Event rows use `baseline starts` where present, `baseline ends/cycling starts`, and repeated `prompt` markers; durations are `n/a`. The depositor's conversion notebook computes these onsets from one recorded time per participant, the start of cycling: `baseline starts` is 90 s before it and the prompts follow it at fixed 180 s steps. The prompt rows are therefore scheduled times, not individually logged responses. `sub-02` has no `baseline starts` row because its cycling start (88.86 s) is less than 90 s after the recording began. The root `task-cycling_events.json` describes the event columns.
 
 ## Acquisition
 
@@ -17,7 +17,8 @@ According to the associated article, signals were recorded with an Artinis Brite
 ## Source
 
 - Dataset: Mendeley Data version 1, https://data.mendeley.com/datasets/sm52dzvj4n/1, DOI `10.17632/sm52dzvj4n.1`.
-- Associated article (a separate publication, not the data source): "Exploring the potential of fNIRS in capturing subjective cycling experiences", PLOS One, https://doi.org/10.1371/journal.pone.0339027.
+- Associated article (a separate publication, not the data source): "Cognitive load in cyclists while navigating in traffic: Effects of static and dynamic route events on neural activity of cyclists measured by fNIRS", PLOS One, https://doi.org/10.1371/journal.pone.0339027. The article analyses previously collected fNIRS recordings of 17 cyclists (6 female, 11 male, aged 19 to 35), which matches `participants.tsv`.
+- Related deposit, not used here: the article's data statement names https://doi.org/10.17026/PT/PIYWW5 (DANS, CC BY-NC-ND 4.0), a separate set of replication tables. No file from it is included.
 
 ## Licence
 
@@ -29,4 +30,4 @@ The associated article states: "The experimental setup and study were reviewed a
 
 ## Contents
 
-The root contains BIDS-NIRS recordings under `sub-01/` through `sub-17/`, conversion and processing code under `code/`, and the `fnirs-montage` and `neuralreport` derivatives. The original source files (17 FIF recordings, 17 CSV files, 4 analysis notebooks, the participant workbook and a requirements file) are not included; they remain available from the Mendeley Data record. Re-running the conversion code requires downloading them first.
+The root contains BIDS-NIRS recordings under `sub-01/` through `sub-17/`, conversion and processing code under `code/`, and the `fnirs-montage` and `neuralreport` derivatives. The original source files (17 FIF recordings, 17 fNIRS CSV exports, 17 self-report rating CSV files, 4 analysis notebooks, the participant workbook and a requirements file) are not included; they remain available from the Mendeley Data record. The recordings here were converted from the FIF files; the fNIRS CSV exports and the self-report ratings were not converted. Re-running the conversion code requires downloading the source files first.

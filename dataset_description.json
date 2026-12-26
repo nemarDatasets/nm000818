@@ -14,7 +14,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds optical density and no measured light intensities; this copy converts the released values unchanged. The repository record does not describe how these values were produced from the measured intensities. The source FIF files label the channels hbo/hbr; the release analysis treats them as optical density at 850 nm ('hbo') and 760 nm ('hbr'), and this copy labels them that way (see README). Source format as read by the converter: MNE-Python FIF raw files."
+      "Description": "This copy converts the values of the released FIF files unchanged. The release analysis treats those values as optical density. The release notebook builds the FIF files from the device's CSV exports, which are also in the release and were not converted here. The repository record does not describe how these values were produced from the measured intensities. The source FIF files label the channels hbo/hbr; the release analysis treats them as optical density at 850 nm ('hbo') and 760 nm ('hbr'), and this copy labels them that way (see README). Source format as read by the converter: MNE-Python FIF raw files."
     },
     {
       "Name": "fNIRS BIDS converter",
@@ -31,7 +31,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite \"Exploring the potential of fNIRS in capturing subjective cycling experiences\" (https://data.mendeley.com/datasets/sm52dzvj4n/1) and the associated study (https://doi.org/10.1371/journal.pone.0339027).",
-  "Version": "1.0.22",
+  "Version": "1.0.23",
   "EthicsApprovals": [
     "The experimental setup and study were reviewed and approved by the Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)."
   ]

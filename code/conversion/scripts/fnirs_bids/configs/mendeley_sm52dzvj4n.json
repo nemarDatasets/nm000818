@@ -39,13 +39,13 @@
  "participants_note": [
   "sex and age from the release file participants.xlsx (sheet 'Participants', columns 'Sex' and 'Age', values as given: sex f/m, age as a whole number); only these two columns are carried (allow-list). Its acquisition date/time, device, hair, cap, route and rating columns are deliberately not carried."
  ],
- "not_converted_note": "P01-P17.csv are per-participant self-report rating rows (notebook 2: 'We have a CSV file with self-report data for each participant, e.g. valence ratings'); the four analysis notebooks and participants.xlsx are not converted.",
+ "not_converted_note": "P01-P17.csv in the release folder data/self-reports are per-participant self-report rating rows (notebook 2: 'We have a CSV file with self-report data for each participant, e.g. valence ratings'); the four analysis notebooks and participants.xlsx are not converted.",
  "known_gaps": [
   "channel kind: the FIF files label the channels hbo/hbr, but the release analysis notebook (2_waveform_analysis_pt_1.ipynb cells 14, 15, 17) treats them as optical density at 760 nm ('hbr' label) and 850 nm ('hbo' label) and applies Beer-Lambert with a per-participant DPF; the stored values (P01: 0.004 to 4.8, all positive) are not mol/L concentrations. This copy writes them as optical density at those wavelengths (values unchanged); the FIF labels are the depositor's",
   "probe wavelengths are not in the FIF files; the release states 760 and 850 nm only in notebooks 2 and 3",
-  "the source Brite CSV exports are not in the release; the FIF files are the depositor's conversion (notebook 1 says 'CSV (from Brite)', notebook 2 says 'converted from OxySoft')",
+  "the source Brite CSV exports (release folder data/csv, 17 files) were not used by this conversion; the FIF files are the depositor's conversion (notebook 1 says 'CSV (from Brite)', notebook 2 says 'converted from OxySoft')",
   "event onsets were set by the depositor's notebook 1 (baseline starts 90 s before a 'brite_event' time, cycling starts at it, prompts every 180 s after it)",
-  "no paper linked (census unlinked)"
+  "associated article: https://doi.org/10.1371/journal.pone.0339027 (linked after the conversion)"
  ],
  "participants_csv": {
   "path": "participants.xlsx",

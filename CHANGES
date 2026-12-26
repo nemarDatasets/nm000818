@@ -1,3 +1,10 @@
+1.0.23	2026-12-26
+	- README.md: corrected the title of the associated PLOS One article and stated how it relates to these recordings; named the separate DANS deposit that is not used here.
+	- README.md: listed all 34 CSV files of the source release (17 fNIRS exports and 17 self-report files); earlier versions listed 17.
+	- README.md: stated that baseline and prompt onsets are computed from the cycling start time, and why sub-02 has no baseline row.
+	- dataset_description.json and the conversion configuration: corrected the statements about the CSV exports.
+	- No recording, channel or event file changed.
+
 1.0.22	2026-12-26
 	- dataset_description.json: GeneratedBy description no longer attributes to README.md a passage that README.md does not contain.
 
