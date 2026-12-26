@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 17 cyclists riding a pre-defined route, converted to BIDS-NIRS/SNIRF format. Signals were recorded over the prefrontal cortex with 54 channels (27 source-detector pairs at 760 and 850 nm) at 50 Hz and are released as optical density values. Events mark baseline, the start of cycling, and scheduled prompts, supporting study of cognitive load and subjective experience during cycling.",
-  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. Source MNE-Python FIF files were converted to SNIRF with values written unchanged.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 17 cyclists who rode a pre-defined route while wearing a prefrontal continuous-wave system. It is a BIDS-NIRS derivative in SNIRF format, converted from the Mendeley Data release, with 54 optical density channels (760 and 850 nm) sampled at 50 Hz. Event markers for baseline, cycling start and scheduled prompts are included, supporting research on subjective cycling experience and cognitive load.",
+  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters and 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. The source MNE-Python FIF files were converted to BIDS-NIRS/SNIRF with values written unchanged, treated as optical density.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -82,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b03a27a450af4ae88dc04df7049dc694d69e93ce62ef1097ea007d55b5bae40a"
+  "source_hash": "0ae93a4978b3f58938c988bec3c932f92396e7a7712f4fd8754fe34754f9d71f"
 }
