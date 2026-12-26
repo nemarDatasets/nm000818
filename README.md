@@ -32,9 +32,6 @@ The associated article states: "The experimental setup and study were reviewed a
 
 The root contains BIDS-NIRS recordings under `sub-01/` through `sub-17/`, conversion and processing code under `code/`, and the `fnirs-montage` and `neuralreport` derivatives. The original source files (17 FIF recordings, 17 fNIRS CSV exports, 17 self-report rating CSV files, 4 analysis notebooks, the participant workbook and a requirements file) are not included; they remain available from the Mendeley Data record. The recordings here were converted from the FIF files; the fNIRS CSV exports and the self-report ratings were not converted. Re-running the conversion code requires downloading the source files first.
 
-## Known channel quality issues
-
-Three channels with flat or constant signal segments are marked  () in their  sidecars: two channels in  (, indices 32 and 33) and one channel in  (, index 20).
 
 ## Channel Quality Notes
 
