@@ -1,4 +1,6 @@
 1.0.25	2026-12-26
+  - Reverted 363 over-marked channels back to good across the 17 *_channels.tsv files; kept bad only on the 6 constant channels in sub-07 and very weak channel 17 (0-indexed) in sub-16.
+  - Rewrote all 17 SNIRF recordings without acquisition timestamps while preserving identical signals and timing.
 	- Marked three flat/constant-signal channels as status=bad in sub-07 (2 channels) and sub-16 (1 channel) channels.tsv and documented them in README.
 	- Recorded prior removal of an extraneous/non-recording file from the repository.
 1.0.23	2026-12-26

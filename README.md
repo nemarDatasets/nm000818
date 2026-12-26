@@ -35,3 +35,7 @@ The root contains BIDS-NIRS recordings under `sub-01/` through `sub-17/`, conver
 ## Known channel quality issues
 
 Three channels with flat or constant signal segments are marked  () in their  sidecars: two channels in  (, indices 32 and 33) and one channel in  (, index 20).
+
+## Channel Quality Notes
+
+Seven channels (out of 918 total across 17 recordings) are marked  in : six practically constant channels in  () and one very weak channel in  (0-indexed channel 17, ). All other 911 channels are marked .
