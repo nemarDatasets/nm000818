@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 cyclists who rode a pre-defined route while prefrontal cortex activity was measured with a continuous-wave system. It is a BIDS-NIRS derivative in SNIRF format, converted from the Mendeley Data release. The signals are optical density at 760 and 850 nm and are not hemoglobin concentrations. Event markers for baseline, cycling start and scheduled prompts are included.",
-  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. The 54 channels are the 27 source-detector pairs at two wavelengths.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 17 cyclists who rode a pre-defined route while prefrontal cortex activity was measured. It is a BIDS-NIRS derivative in SNIRF format, converted from a Mendeley Data release. It contains 54 optical density channels (27 source-detector pairs at 760 and 850 nm) sampled at 50 Hz, with event markers for baseline, cycling start and scheduled prompts. The data support research on subjective experience and cognitive load during cycling.",
+  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. The source MNE-Python FIF files were converted to BIDS-NIRS/SNIRF with the signal values written unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,12 +29,6 @@
     },
     {
       "term": "BIDS-NIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -88,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5c513b3f3e97270b9e4ad35435e50c304d2f439fd476929e8c15b104c4d3a243"
+  "source_hash": "ad899131e81269039990e86ac7949b930961cfba09cf7d3324925e4493efbd7e"
 }
