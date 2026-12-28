@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "A BIDS-NIRS derivative conversion of a Mendeley Data release of continuous-wave fNIRS recordings from 17 cyclists riding a pre-defined route. Recordings use 54 optical-density channels (27 source-detector pairs at 760 and 850 nm) over the prefrontal cortex, sampled at 50 Hz. The dataset includes event markers, channel quality annotations, and is associated with a study of cognitive load in cyclists navigating traffic.",
-  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. Source MNE-Python FIF files were converted to SNIRF/BIDS-NIRS with signal values unchanged (optical density).",
+  "description": "A BIDS-NIRS derivative release of continuous-wave fNIRS recordings from 17 cyclists riding a pre-defined route, converted to SNIRF format from a Mendeley Data deposit. The signals are optical density at 760 and 850 nm over the prefrontal cortex (54 channels, 50 Hz, about 9.57 hours in total). The dataset includes event markers for baseline, cycling start and scheduled prompts, plus channel quality annotations. It supports studies of cognitive load and subjective experience during cycling in traffic.",
+  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 source-detector pairs) over the prefrontal cortex while participants cycled a pre-defined route. Source MNE-Python FIF files were converted unchanged to BIDS-NIRS/SNIRF, with channels labeled as optical density at 760 and 850 nm.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,9 +28,10 @@
       "term": "optical density"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -84,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8e713d9c541bb559e8dc679259df51f81b18108960324e4c68bd530c90786b75"
+  "source_hash": "efccdaa83da758d169db79cc5a37cba86053f2585e46b6d6041b8b4503399737"
 }
