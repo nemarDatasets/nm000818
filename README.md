@@ -48,3 +48,5 @@ To find saturated channels, the values were converted to intensity (10 to the po
 | sub-14 | S1_D1 760, S1_D1 850 |
 | sub-16 | S1_D1 850, S4_D6 760, S4_D6 850, S5_D3 760, S5_D7 850, S7_D5 760, S7_D5 850 |
 | sub-17 | S10_D8 760, S10_D8 850, S3_D4 760, S3_D4 850 |
+
+At the dark end, seven more channels get less than 1% of the typical light (the median over the channels of the recording, as intensity) in 50 to 86% of the windows: S2_D3 760 and S3_D2 760 in sub-05, S3_D4 760 in sub-16, and S7_D5 and S7_D7 at both wavelengths in sub-17. Whether they still carry a heartbeat cannot be tested, because too many normal channels of these recordings show no pulse either, probably due to movement. They are still marked `good`. Check them before computing HbO and HbR.
