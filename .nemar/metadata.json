@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "A BIDS-NIRS derivative release of continuous-wave fNIRS recordings from 17 cyclists who rode a pre-defined route, recorded over the prefrontal cortex with 54 channels (27 source-detector pairs at 760 and 850 nm) at 50 Hz. The signals are stored as optical density in SNIRF format, with events marking baseline, cycling start and scheduled prompts. The data were converted from the Mendeley Data deposit and relate to a study of cognitive load in cyclists navigating traffic.",
-  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. Source MNE-Python FIF files were converted to BIDS-NIRS/SNIRF with values written unchanged.",
+  "description": "A BIDS-NIRS derivative conversion of a Mendeley Data release of continuous-wave fNIRS recordings from 17 cyclists riding a pre-defined route. Recordings use 54 optical-density channels (27 source-detector pairs at 760 and 850 nm) over the prefrontal cortex, sampled at 50 Hz. The dataset includes event markers, channel quality annotations, and is associated with a study of cognitive load in cyclists navigating traffic.",
+  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 measurement channels) over the prefrontal cortex while participants cycled a pre-defined route. Source MNE-Python FIF files were converted to SNIRF/BIDS-NIRS with signal values unchanged (optical density).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,15 +22,15 @@
       "term": "cognitive load"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "optical density"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -84,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "882192765238b17c2ee707da187a593a45fffad1d4a33e5a39d8ecd5f930ab78"
+  "source_hash": "8e713d9c541bb559e8dc679259df51f81b18108960324e4c68bd530c90786b75"
 }
