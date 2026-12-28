@@ -1,4 +1,5 @@
 1.0.26	2026-12-26
+  - Change made by NEMAR, not by the depositor: marked four more channels bad (S2_D3 in sub-04 and S5_D7 in sub-09, both wavelengths), probably saturated by light for more than half of the recording. Total 33 bad channels of 918. README: explains both ends of the value range and lists 23 more channels to check. No recording changed.
   - Change made by NEMAR, not by the depositor: marked 22 channels bad ("at ceiling for at least half of the recording"; 8 in sub-01, 1 in sub-05, 2 in sub-07, 11 in sub-09). They had been set back to good in 1.0.25 on NEMAR's advice, which had not considered saturation. Total 29 bad channels of 918.
   - Corrected the number of channels set back to good in 1.0.25: 362, not 363. No recording changed.
 

@@ -35,4 +35,16 @@ The root contains BIDS-NIRS recordings under `sub-01/` through `sub-17/`, conver
 
 ## Channel Quality Notes
 
-Of the 918 channels across the 17 recordings, 29 are marked `bad` in `*_channels.tsv`: six practically constant channels in `sub-07` (`status_description: "constant signal"`), one very weak channel in `sub-16` (0-indexed channel 17, `status_description: "very weak signal"`), and 22 channels that sit at the highest recorded value (4.8165) for at least half of the recording (`status_description: "at ceiling for at least half of the recording"`; 8 in `sub-01`, 1 in `sub-05`, 2 in `sub-07` and 11 in `sub-09`). The other 889 channels are marked `good`; some of them reach the same ceiling for shorter periods. NEMAR marked the 22 channels during its publication review.
+Of the 918 channels across the 17 recordings, 33 are marked `bad` in `*_channels.tsv`: six practically constant channels in `sub-07` (`status_description: "constant signal"`), one very weak channel in `sub-16` (0-indexed channel 17, `status_description: "very weak signal"`), 22 channels that sit at the highest recorded value (4.8165) for at least half of the recording (`status_description: "at ceiling for at least half of the recording"`; 8 in `sub-01`, 1 in `sub-05`, 2 in `sub-07` and 11 in `sub-09`), and four channels that are probably saturated by light (S2_D3 in `sub-04` and S5_D7 in `sub-09`, both wavelengths; see below). The other 885 channels are marked `good`; some of them reach the highest value (4.8165) for shorter periods. NEMAR marked the 22 and the four channels during its publication review.
+
+The values are optical densities, so a high value means little light. Read as base-10 optical density, 4.8165 is an intensity of 1/65535, the smallest step of a 16-bit range, so channels at this value hold no usable light. At the other end, some channels stay flat at about 0.02, which is an intensity of about 0.955. NEMAR found a similar light ceiling in another dataset recorded with an Artinis Brite MKII. The source does not state either limit; this reading is an inference.
+
+To find saturated channels, the values were converted to intensity (10 to the power of minus the value) and divided into windows of one second. A window counts as saturated if its mean is above 0.9 and its standard deviation is below 0.01% of that mean. The four channels above are saturated in 64% to 72% of the windows. The channel marked "very weak signal" in `sub-16` is saturated in 56% of them. Another 23 channels are saturated in 10% to 50% of the windows and are still marked `good`. Check them before computing HbO and HbR:
+
+| Participant | Channels |
+| --- | --- |
+| sub-03 | S4_D6 760, S4_D6 850 |
+| sub-13 | S2_D1 850, S5_D7 760, S5_D7 850, S6_D5 850, S7_D5 760, S7_D5 850, S7_D7 850, S8_D7 850 |
+| sub-14 | S1_D1 760, S1_D1 850 |
+| sub-16 | S1_D1 850, S4_D6 760, S4_D6 850, S5_D3 760, S5_D7 850, S7_D5 760, S7_D5 850 |
+| sub-17 | S10_D8 760, S10_D8 850, S3_D4 760, S3_D4 850 |

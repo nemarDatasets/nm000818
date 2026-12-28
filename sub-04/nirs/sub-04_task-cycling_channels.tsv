@@ -11,8 +11,8 @@ S3_D2 760	NIRSCWOPTICALDENSITY	S3	D2	760.0	n/a	good
 S3_D2 850	NIRSCWOPTICALDENSITY	S3	D2	850.0	n/a	good	
 S4_D2 760	NIRSCWOPTICALDENSITY	S4	D2	760.0	n/a	good	
 S4_D2 850	NIRSCWOPTICALDENSITY	S4	D2	850.0	n/a	good	
-S2_D3 760	NIRSCWOPTICALDENSITY	S2	D3	760.0	n/a	good	
-S2_D3 850	NIRSCWOPTICALDENSITY	S2	D3	850.0	n/a	good	
+S2_D3 760	NIRSCWOPTICALDENSITY	S2	D3	760.0	n/a	bad	probably saturated by light: flat at the lowest optical density (about 0.02) for 70.9% of the recording
+S2_D3 850	NIRSCWOPTICALDENSITY	S2	D3	850.0	n/a	bad	probably saturated by light: flat at the lowest optical density (about 0.02) for 71.3% of the recording
 S3_D3 760	NIRSCWOPTICALDENSITY	S3	D3	760.0	n/a	good	
 S3_D3 850	NIRSCWOPTICALDENSITY	S3	D3	850.0	n/a	good	
 S5_D3 760	NIRSCWOPTICALDENSITY	S5	D3	760.0	n/a	good	

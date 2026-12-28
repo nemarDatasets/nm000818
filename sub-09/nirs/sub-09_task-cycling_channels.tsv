@@ -39,8 +39,8 @@ S8_D6 760	NIRSCWOPTICALDENSITY	S8	D6	760.0	n/a	bad	at ceiling for at least half 
 S8_D6 850	NIRSCWOPTICALDENSITY	S8	D6	850.0	n/a	bad	at ceiling for at least half of the recording
 S9_D6 760	NIRSCWOPTICALDENSITY	S9	D6	760.0	n/a	good	
 S9_D6 850	NIRSCWOPTICALDENSITY	S9	D6	850.0	n/a	good	
-S5_D7 760	NIRSCWOPTICALDENSITY	S5	D7	760.0	n/a	good	
-S5_D7 850	NIRSCWOPTICALDENSITY	S5	D7	850.0	n/a	good	
+S5_D7 760	NIRSCWOPTICALDENSITY	S5	D7	760.0	n/a	bad	probably saturated by light: flat at the lowest optical density (about 0.02) for 64.7% of the recording
+S5_D7 850	NIRSCWOPTICALDENSITY	S5	D7	850.0	n/a	bad	probably saturated by light: flat at the lowest optical density (about 0.02) for 69.5% of the recording
 S7_D7 760	NIRSCWOPTICALDENSITY	S7	D7	760.0	n/a	bad	at ceiling for at least half of the recording
 S7_D7 850	NIRSCWOPTICALDENSITY	S7	D7	850.0	n/a	good	
 S8_D7 760	NIRSCWOPTICALDENSITY	S8	D7	760.0	n/a	good	
