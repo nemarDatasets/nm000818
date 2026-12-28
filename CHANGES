@@ -1,116 +1,79 @@
 1.0.26	2026-12-26
-  - Change made by NEMAR, not by the depositor: marked four more channels bad (S2_D3 in sub-04 and S5_D7 in sub-09, both wavelengths), probably saturated by light for more than half of the recording. Total 33 bad channels of 918. README: explains both ends of the value range and lists 23 more channels to check at the bright end and seven at the dark end. No recording changed.
-  - Change made by NEMAR, not by the depositor: marked 22 channels bad ("at ceiling for at least half of the recording"; 8 in sub-01, 1 in sub-05, 2 in sub-07, 11 in sub-09). They had been set back to good in 1.0.25 on NEMAR's advice, which had not considered saturation. Total 29 bad channels of 918.
-  - Corrected the number of channels set back to good in 1.0.25: 362, not 363. No recording changed.
+  - 26 channels marked bad by NEMAR, not by the depositor: 22 that stay at the highest value for at least half of the recording (8 in sub-01, 1 in sub-05, 2 in sub-07, 11 in sub-09) and 4 that are probably saturated by light (S2_D3 in sub-04, S5_D7 in sub-09, both wavelengths). With the 7 of version 1.0.25, 33 of 918 channels are bad.
+  - README: explains both ends of the value range and lists 30 more channels to check. CHANGES shortened; the longer text is in the Git history. No recording changed.
 
 1.0.25	2026-12-26
-  - Reverted 362 over-marked channels back to good across the 17 *_channels.tsv files; kept bad only on the 6 constant channels in sub-07 and very weak channel 17 (0-indexed) in sub-16.
-  - Rewrote all 17 SNIRF recordings without acquisition timestamps while preserving identical signals and timing.
-	- Recorded prior removal of an extraneous/non-recording file from the repository.
+  - 362 channels that had been marked bad by mistake set back to good. Bad stayed 7: six constant channels in sub-07 and one very weak channel in sub-16.
+  - All 17 SNIRF recordings rewritten without acquisition timestamps; signals and timing are identical. The number 1.0.24 was not used.
+
 1.0.23	2026-12-26
-	- README.md: corrected the title of the associated PLOS One article and stated how it relates to these recordings; named the separate DANS deposit that is not used here.
-	- README.md: listed all 34 CSV files of the source release (17 fNIRS exports and 17 self-report files); earlier versions listed 17.
-	- README.md: stated that baseline and prompt onsets are computed from the cycling start time, and why sub-02 has no baseline row.
-	- dataset_description.json and the conversion configuration: corrected the statements about the CSV exports.
-	- No recording, channel or event file changed.
+  - README: article title, list of the 34 source CSV files and description of the event timing corrected. No recording, channel or event file changed.
 
 1.0.22	2026-12-26
-	- dataset_description.json: GeneratedBy description no longer attributes to README.md a passage that README.md does not contain.
+  - Wrong reference to the README removed from GeneratedBy.
 
 1.0.21	2026-12-25
-	- Added Manufacturer and ManufacturersModelName (Artinis Brite MKII, from the associated article) to the 17 NIRS sidecars.
-	- EthicsApprovals now quotes the full approval sentence of the associated article.
-	- README.md: separate Acquisition, Source, Licence and Ethics sections; listed the source files that are not included.
-	- participants.json: corrected the participant_id description and added levels for sex.
-	- code/README and code/conversion/run.sh: corrected the inventory and stated that the source files must be downloaded first.
-	- derivatives/neuralreport/summary.json: removed an internal environment name from a note.
-	- No recording, channel or event file changed.
+  - Device (Artinis Brite MKII) added to the 17 sidecars, full ethics sentence quoted, participants.json and README corrected. No recording, channel or event file changed.
 
 1.0.20	2026-12-21
-	- Scrubbed internal processing and environment references from conversion and processing documentation and the fNIRS montage derivative; standardized derivative generator metadata.
-	- Updated dataset version; no data, code, or sourcedata files were deleted.
+  - Internal names removed from code documentation and montage files. No data changed.
 
 1.0.19	2026-12-20
-  - Replaced the internal converter identity and source URL with neutral deposit metadata.
-  - Restored concise derivative-processing and on-disk event documentation in README.md, including the FIF hbo/hbr labels and optical-density interpretation.
+  - README: processing, event files and the hbo/hbr labels of the source described.
 
 1.0.18	2026-12-20
-  - Reconciled the README with the on-disk release inventory, exact source and publication citations, and recording facts.
-  - Replaced the root licence notice with the official NEMAR CC-BY-4.0 text.
-  - Scrubbed environment-specific wording from conversion-code documentation; no code, derivative, or recording data were deleted.
+  - README matched to the files; official CC-BY-4.0 text as LICENSE. No recording changed.
 
 1.0.17	2026-12-15
-  - Verified BIDS metadata and updated CHANGES date for publication.
+  - Metadata checked.
 
 1.0.16	2026-12-15
-  - Update metadata date.
+  - Date updated.
 
 1.0.15	2026-12-06
-  - Pinned exact Mendeley Data v1 dataset DOI 10.17632/sm52dzvj4n.1 in SourceDatasets, cited the PLOS ONE article 10.1371/journal.pone.0339027 separately in ReferencesAndLinks and README, and omitted the four analysis notebooks and auxiliary source files from the release.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+  - Source set to Mendeley Data version 1 (10.17632/sm52dzvj4n.1), the article cited separately. Analysis notebooks and other source files left out.
 
 1.0.14	2026-12-04
-  - Repaired false no-licence boilerplate for open SPDX licence.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+  - Wrong statement about a missing licence corrected.
 
 1.0.13	2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+  - Citation, licence and ethics sections added to the README. Three document and image files removed.
 
 1.0.12	2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name is "Exploring the potential of fNIRS in capturing subjective cycling experiences", the title of the upstream record (since 2026-11-21); the earlier entries that give another Name describe names no longer in use. README title set to match.
-  - Wording that described this copy as private or pre-release replaced with a plain statement of its source (CHANGES).
-  - Version and DatasetVersion in dataset_description.json set to 1.0.12.
-  - No data file changed.
+  - Name is the title of the source record. Dates in CHANGES set to the day each version was first recorded here. No data file changed.
 
 1.0.11	2026-11-28
-  - DatasetType set to derivative: the release holds optical density, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
+  - DatasetType corrected to derivative, because the release holds optical density, not light intensities. No data file changed.
 
 1.0.10	2026-11-18
-  - Removed an outdated redistribution note; the source licence permits redistribution.
+  - Outdated note on redistribution removed.
 
 1.0.9	2026-11-18
-  - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+  - LICENSE added.
 
 1.0.8	2026-11-18
-  - README wording describing a pre-release was replaced; the source licence permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a BIDS deposit.
+  - README no longer describes a pre-release.
 
 1.0.7	2026-11-17
-  - Removed the outdated README note about omitted original files; signal data were not changed.
+  - Outdated README note on source files removed. No signal data changed.
 
 1.0.6	2026-11-14
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS during cycling to capture subjective cycling experiences in adults (Chinpongsuwan 2025).
-  - The participant-code mapping was moved to a source label table and is not part of this release.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit; the previous URL did not resolve.
+  - Name changed (no longer in use). Code link corrected.
 
 1.0.5	2026-11-13
-  - Paper-match notes were normalized; no fact, value, or verdict changed.
+  - Notes on the comparison with the paper edited.
 
 1.0.4	2026-11-11
-  - Metadata enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
-  - fNIRS montage derivative added (41 text files, checked against its manifest and montage QA).
-  - Provenance inputs, checksums, and code version were recorded.
+  - Montage files and checksums added.
 
 1.0.3	2026-11-09
-  - Paper/report matching notes were added, recording deposit values, repository values, verdicts, quotations, and source pages.
-  - A source citation text and CC-BY notice were added.
+  - Notes on the comparison with the paper added.
 
 1.0.2	2026-11-05
-  - The original release files were captured with checksums, licence, and retrieval notes; the source files are not included in this release.
-  - Conversion code, dataset configuration, census inputs, run script, quality-control scripts, and reports were added.
-  - Quality-control results recorded the optical-density unit check, consistent channel layout, and seven outlier recordings.
-  - Processing configuration and pipeline code were added for optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs, and evoked responses.
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS during subjective cycling experiences (Chinpongsuwan 2025).
+  - Conversion code, quality checks and a processing script added. Name changed (no longer in use).
 
 1.0.1	2026-11-05
-  - participants.tsv: sex and age of P01-P17 from the release participants.xlsx (allow-list: Sex, Age only; dates, times and serial numbers are not carried). Signal data unchanged.
+  - Sex and age added to participants.tsv. Signal data unchanged.
 
 1.0.0	2026-11-05
   - Initial NEMAR deposit: BIDS-NIRS conversion of the public source release.
