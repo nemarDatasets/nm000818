@@ -34,5 +34,6 @@
   "Version": "1.0.26",
   "EthicsApprovals": [
     "The experimental setup and study were reviewed and approved by the Natural Sciences & Engineering Sciences (NES) Ethics Committee of the Faculty of Engineering Technology of the University of Twente (Request number: 230212)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000818"
 }
