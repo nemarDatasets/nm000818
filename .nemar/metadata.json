@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring the potential of fNIRS in capturing subjective cycling experiences",
-  "description": "A BIDS-NIRS derivative release of continuous-wave fNIRS recordings from 17 cyclists riding a pre-defined route, converted to SNIRF format from a Mendeley Data deposit. The signals are optical density at 760 and 850 nm over the prefrontal cortex (54 channels, 50 Hz, about 9.57 hours in total). The dataset includes event markers for baseline, cycling start and scheduled prompts, plus channel quality annotations. It supports studies of cognitive load and subjective experience during cycling in traffic.",
-  "methods_description": "Signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 source-detector pairs) over the prefrontal cortex while participants cycled a pre-defined route. Source MNE-Python FIF files were converted unchanged to BIDS-NIRS/SNIRF, with channels labeled as optical density at 760 and 850 nm.",
+  "description": "A BIDS-NIRS derivative release of continuous-wave fNIRS recordings from 17 cyclists who rode a pre-defined route while prefrontal cortex activity was measured. The data are optical density signals at 760 and 850 nm (54 channels, 50 Hz, about 9.57 hours in total) converted from the original Mendeley Data release to SNIRF. The release includes event markers for baseline, cycling start and scheduled prompts, plus channel quality annotations.",
+  "methods_description": "According to the associated article, signals were recorded with an Artinis Brite MKII continuous-wave fNIRS system (760 and 850 nm, 50 Hz, 10 emitters, 8 detectors, 27 source-detector pairs) over the prefrontal cortex while participants cycled a pre-defined route. Source MNE-Python FIF files were converted to BIDS-NIRS/SNIRF with the signal values left unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,19 +19,16 @@
       "term": "cycling"
     },
     {
-      "term": "cognitive load"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
       "term": "optical density"
     },
     {
-      "term": "SNIRF"
+      "term": "cognitive load"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -72,7 +69,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.77 GB (75 files)"
+    "726 MB (18 files)"
   ],
   "formats": [
     ".html",
@@ -85,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "efccdaa83da758d169db79cc5a37cba86053f2585e46b6d6041b8b4503399737"
+  "source_hash": "3f35033c0db4c50bbdc4ad5086a299b4df2d880e45a9bc7ec098a5e3e5cdb7d4"
 }
